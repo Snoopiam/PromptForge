@@ -1,0 +1,5 @@
+{
+  "name": "PromptForge",
+  "description": "An interactive, client-side application designed to help users craft, enhance, organize, and test AI prompts through a guided Q&A flow and a powerful editor. Features include a prompt library, a testing environment, and a learning hub, all powered by the Gemini API.",
+  "requestFramePermissions": []
+}
